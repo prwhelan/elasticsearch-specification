@@ -1,8 +1,8 @@
 {
   "transform.get_node_stats": {
     "documentation": {
-      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/get-transform-node-stats.html",
-      "description": "Retrieves transform usage information for transform nodes."
+      "url": "https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-get-node-stats",
+      "description": "Retrieves transform usage information for transform nodes"
     },
     "stability": "stable",
     "visibility": "public",
